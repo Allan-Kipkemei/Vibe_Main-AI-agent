@@ -1,4 +1,4 @@
-# Vibe
+#vibe code
 
 > Create Apps and Websites by chatting with AI
 
